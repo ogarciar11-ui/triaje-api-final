@@ -1,0 +1,6 @@
+@ApiTriaje22693_HostAddress = http://localhost:5085
+
+GET {{ApiTriaje22693_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
